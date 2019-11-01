@@ -1,6 +1,6 @@
 # Execute code inside the VNFs
-In order to execute CLI commands inside a deployed Docker VNF in son-emu, different options exist:
-* execute the CLI command from the containernet prompt in son-emu.  
+In order to execute CLI commands inside a deployed Docker VNF in vim-emu, different options exist:
+* execute the CLI command from the containernet prompt in vim-emu.  
 `containernet> vnf_name command`  
 
 * A terminal window can be started for a VNF using the Docker CLI:  
@@ -9,14 +9,14 @@ In order to execute CLI commands inside a deployed Docker VNF in son-emu, differ
 * An xterm terminal window can be started by using son-cli:  
 `son-monitor xterm -n vnf_name1 vnf_name2`  
 
-* An xterm window can be started via the REST API of son-emu:  
-`GET http://<son-emu-rest-api>/restapi/monitor/term`
+* An xterm window can be started via the REST API of vim-emu:  
+`GET http://<vim-emu-rest-api>/restapi/monitor/term`
 
-* By double-clicking on a VNF in the son-emu dashboard, a call to the son-emu REST api described above is done.  
+* By double-clicking on a VNF in the vim-emu dashboard, a call to the vim-emu REST api described above is done.  
 xterm windows can be forwarded using X11. The detailed configuration is described below.
 
 ## X11 settings for forwarding xterm windows
-In case the SONATA SDK is running in a VM, the xterm window can be forwarded to the host using X11. This way an xterm can be started from the son-emu dashboard web interface.
+In case the SONATA SDK is running in a VM, the xterm window can be forwarded to the host using X11. This way an xterm can be started from the vim-emu dashboard web interface.
 
 ### SONATA SDK VM settings:
 X11 needs to be directed to the IP address of the host, by setting the `DISPLAY` environment variable.  

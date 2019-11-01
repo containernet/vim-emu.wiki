@@ -32,4 +32,4 @@ nd member_vnf_index=2 vdur=vdu01 interface=v2-out at RO info
 
 **Solution:**
 This error points to **unused connection points defined in VNFDs but not used in the NSD!**
-see: https://github.com/sonata-nfv/son-emu/issues/297
+see: https://github.com/containernet/vim-emu/issues/297
