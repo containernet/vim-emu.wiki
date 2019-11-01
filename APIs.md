@@ -1,7 +1,7 @@
 # REST API
 
-The son-emu/vim-emu REST API endpoint is coded in `src/emuvim/rest/rest_api_endpoint.py` 
-This REST API is mainly used by the `son-cli` tools to control a deployed service in son-emu/vim-emu.
+The vim-emu REST API endpoint is coded in `src/emuvim/rest/rest_api_endpoint.py` 
+This REST API is mainly used by the `son-cli` tools to control a deployed service in vim-emu.
 This page gives an overview of implemented REST API commands.
 
 ## Datacenter
@@ -407,11 +407,11 @@ return: message string indicating if the chain action is successful or not
 
 # Dummy Gatekeeper API
 
-Use the Dummy Gatekeeper's API directly to push a package to the emulator: [Repository](https://github.com/sonata-nfv/son-emu/tree/master/src/emuvim/api/sonata)
+Use the Dummy Gatekeeper's API directly to push a package to the emulator: [Repository](https://github.com/containernet/vim-emu/tree/master/src/emuvim/api/sonata)
 
 ## Use the SONATA toolset to push a package to the emulator
 The REST API of the Dummy Gatekeeper can be used to deploy a SONATA service package.
-The `son-access` tool has a feature to push a SONATA service package either to a SONATA MANO platform or to the `son-emu/vim-emu` emulator in the SDK environment.
+The `son-access` tool has a feature to push a SONATA service package either to a SONATA MANO platform or to the `vim-emu` emulator in the SDK environment.
 To push a package to the emulator:
 1) Initialize a workspace: `son-workspace --init` 
 
@@ -421,6 +421,6 @@ To push a package to the emulator:
 3) Push the package: `son-access -p emu push --upload sonata-service.son`
 
 4) Deploy the latest pushed package: `son-access -p emu push --deploy latest`  
-This last step can be omitted if the Dummy Gatekeeper is configured to automatically deploy pushed package, see explanation of the `auto_deploy` flag [here](https://github.com/sonata-nfv/son-emu/wiki/son-emu-topology-file).
+This last step can be omitted if the Dummy Gatekeeper is configured to automatically deploy pushed package, see explanation of the `auto_deploy` flag [here](https://github.com/containernet/vim-emu/wiki/son-emu-topology-file).
 
 

@@ -7,7 +7,7 @@ The following line of code in the topology file creates a containernet instance:
 `net = DCNetwork(controller=RemoteController, monitor=True, enable_learning=False)`
 
 #### Optional flags
-* `monitor` when set to `True`, this flag starts a cAdvisor and Prometheus Pushgateway Docker container alongside son-emu. cAdvisor will monitor general metrics of the deployed Docker VNFs. The Pushgateway will collect specific flow counters that are exported from the son-emu virtual network implemented by OpenvSwitch.
+* `monitor` when set to `True`, this flag starts a cAdvisor and Prometheus Pushgateway Docker container alongside vim-emu. cAdvisor will monitor general metrics of the deployed Docker VNFs. The Pushgateway will collect specific flow counters that are exported from the vim-emu virtual network implemented by OpenvSwitch.
 This needs to be enabled for `son-monitor` (a `son-cli` tool) to work. 
 
 * `enable_learning` when set to `True`, this flag configures the OpenvSwitch networking in `son-emu` with `fail mode=standalone`. This means the 'son-emu' network topology will function as a self-learning switch.

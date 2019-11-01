@@ -12,7 +12,7 @@ optional arguments:
   --datacenter DATACENTER, -d DATACENTER
                         Data center to which the command should be applied.
   --endpoint ENDPOINT, -e ENDPOINT
-                        REST API endpoint of son-emu
+                        REST API endpoint of vim-emu
                         (default:http://127.0.0.1:5001)
 ```
 
@@ -41,7 +41,7 @@ optional arguments:
                         e.g. '(id=input,ip=10.0.10.3/24),(id=output,ip=10.0.10.4/24)' 
                         for multiple interfaces.
   --endpoint ENDPOINT, -e ENDPOINT
-                        REST API endpoint of son-emu (default:http://127.0.0.1:5001)
+                        REST API endpoint of vim-emu (default:http://127.0.0.1:5001)
 ```
 
 | Command/Example | Description |
@@ -53,7 +53,7 @@ optional arguments:
 | `vim-emu compute stop -d DC1 -n vnf1` | Stop container vnf1 |
 | `vim-emu compute list` | List info about all running containers |
 | `vim-emu compute status -d DC1 -n vnf1` | Get status info of vnf1  |
-| `vim-emu compute xterm vnf1 vnf2`| start an xterm window that attaches to the CLI of the vnf docker container (does not work yet when accessing son-emu running in an isolated VM)|
+| `vim-emu compute xterm vnf1 vnf2`| start an xterm window that attaches to the CLI of the vnf docker container (does not work yet when accessing vim-emu running in an isolated VM)|
 
 
 ## vim-emu network
@@ -81,7 +81,7 @@ optional arguments:
                         cookie for this flow, as easy to use identifier (eg.
                         per tenant/service)
   --endpoint ENDPOINT, -e ENDPOINT
-                        REST API endpoint of son-emu
+                        REST API endpoint of vim-emu
                         (default:http://127.0.0.1:5001)
 ```
 
@@ -111,13 +111,13 @@ optional arguments:
   --datacenter DATACENTER, -d DATACENTER
                         Data center where the vnf is deployed
   --endpoint ENDPOINT, -e ENDPOINT
-                        REST API endpoint of son-emu
+                        REST API endpoint of vim-emu
                         (default:http://127.0.0.1:5001)
 ```
 
 | Command/Example | Description |
 | --- | --- |
-| `vim-emu monitor setup_metric -vnf vnf1:intf1 --metric tx_packets` | Initializes son-emu to export port statistics of vnf 'vnf1', interface 'intf1' to a Prometheus push gateway. Possible metrics: tx_bytes, rx_bytes, rx_packets, tx_packets|
+| `vim-emu monitor setup_metric -vnf vnf1:intf1 --metric tx_packets` | Initializes vim-emu to export port statistics of vnf 'vnf1', interface 'intf1' to a Prometheus push gateway. Possible metrics: tx_bytes, rx_bytes, rx_packets, tx_packets|
 | `vim-emu monitor stop_metric -vnf vnf1:intf1 --metric tx_packets` | Stops the export of previously started metrics|
 | `vim-emu monitor setup_flow -vnf vnf1:input --metric tx_packets --cookie 10` | Export to a Prometheus pushgateway the transmitted packets count of the flow with cookie = 10.  The monitored flow inputs to the port where the interface 'input' of 'vnf1' is connected to|
 | `vim-emu monitor stop_flow -vnf vnf1:input --metric tx_packets --cookie 10` | Stop exporting the transmitted packets count of the flow with cookie = 10. The monitored flow inputs to the port where the interface 'input' of 'vnf1' is connected to|

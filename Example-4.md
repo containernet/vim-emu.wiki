@@ -35,7 +35,7 @@ Attention: The vTC VNF forwards traffic only in ONE DIRECTION. This makes it nec
 
 ### Step-by-step example:
 Alternative for step 2-3: use the son-access tool: 
-see [here](https://github.com/sonata-nfv/son-emu/wiki/Dummy-Gatekeeper-API)
+see [here](https://github.com/containernet/vim-emu/wiki/Dummy-Gatekeeper-API)
 
 ```bash
 # 1. (Terminal1) start the demo topology

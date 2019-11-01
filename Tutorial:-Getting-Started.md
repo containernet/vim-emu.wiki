@@ -19,7 +19,7 @@
 ---
 
 ## Workflow
-The following figure shows the general architecture of son-emu/vim-emu platform and depicts the high-level workflow of a developer using it.  
+The following figure shows the general architecture of vim-emu platform and depicts the high-level workflow of a developer using it.  
 ![workflow](img/Son-emu-high-level.png)  
 
 1. define a network service package, consisting of service (NSD) and function (VNFD) descriptors as well as Docker files or pre-build images that contain the network functions to be tested
@@ -33,10 +33,10 @@ In this stage, a developer can directly interact with each running container thr
 
 In examples shown in this article no MANO system will be used, its functions will be done manually.
 
-This example shows how to use son-emu/vim-emu and how to manually deploy some example network service and chain their VNFs.
+This example shows how to use vim-emu and how to manually deploy some example network service and chain their VNFs.
 
 ## Topology definition
-A user can define arbitrary topologies to be emulated by son-emu/vim-emu. The description of these topologies is done with Mininet-like Python scripts as described [here](https://github.com/sonata-nfv/son-emu/wiki/son-emu-topology-file). A couple of example topologies can be found [here](https://github.com/containernet/vim-emu-examples). Two of them will be demostrated and exaplaned in Sections below.
+A user can define arbitrary topologies to be emulated by vim-emu. The description of these topologies is done with Mininet-like Python scripts as described [here](https://github.com/containernet/vim-emu/wiki/son-emu-topology-file). A couple of example topologies can be found [here](https://github.com/containernet/vim-emu-examples). Two of them will be demostrated and exaplaned in Sections below.
 
 Define a topology includes instantiate a DCNetwork object, add datacenters, link them to create an network, instantiate APIs and connect them to the datacenters. If you are familiar with Containernet and Mininet - DCNetwork is a subclass of Containernet class(which inherits the Mininet class), so its object has pretty much the same functions. 
 
@@ -213,7 +213,7 @@ Of course it could be necessary to do other tests than ping and so other tools c
 
 ### Custom image  
 Let's create our own Docker images which will contain what is needed. For example iperf client and server. If you are not familiar with Docker, maybe first you want to checkout the according [Get Started Article](https://docs.docker.com/get-started/). Short summary of what to do: first we create a "Dockerfiles", which is some kind of descriptor of the images to create. Then from this Dockerfiles we create the images and modify our workflow to use it.
-Docker containers used in Containernet must fullfill [certain requirements](https://github.com/sonata-nfv/son-emu/wiki/Container-Requirements). It has to have following packages installed:
+Docker containers used in Containernet must fullfill [certain requirements](https://github.com/containernet/vim-emu/wiki/Container-Requirements). It has to have following packages installed:
 - net-tools
 - iputils-ping
 - iproute2  
