@@ -427,7 +427,7 @@ The 5GTANGO LLCM allows to load instance-specific environment variables (introdu
 So the TangoLLCMEndpoint constructor has the parameter `env_conf_folder` which you can assign a folder with yaml files. Example:  
 ```python
   llcm1 = TangoLLCMEndpoint(
-        "0.0.0.0", 32002, deploy_sap=False,,
+        "0.0.0.0", 32002, deploy_sap=False,
         env_conf_folder="~/tng-industrial-pilot/emulator-topologies/envs/")
 ```    
 Folder:  
