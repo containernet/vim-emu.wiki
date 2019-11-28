@@ -251,7 +251,7 @@ ENV VIM_EMU_CMD "echo 'Client started'"
 ```
 And build:
 ```sh
-sudo docker build --tag=iperf_client -f example-containers/Dockerfile.iperf_server example-containers/
+sudo docker build --tag=iperf_client -f example-containers/Dockerfile.iperf_client example-containers/
 ```  
 
 Now we can repeat the workflow shown above with changes in step 3 and 6:  
