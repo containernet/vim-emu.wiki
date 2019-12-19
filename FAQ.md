@@ -3,7 +3,7 @@ and other observations made during the use of the emulator.
 
 ### Error 'too many open files' during large experiments
 
-Solution is to increase the `ulimit -n` (maximum number of open files) on the machine. Unfortunately, was not able to do this for a normal user on a Ubuntu 16.04. Only for the `root` user.
+Solution is to increase the `ulimit -n` (maximum number of open files) on the machine. Unfortunately, was not able to do this for a normal user on a Ubuntu 18.04. Only for the `root` user.
 
 ```sh
 # switch to root
