@@ -1,6 +1,6 @@
 # vim-emu
 
-This is [SONATA's](http://sonata-nfv.eu) emulation platform.
+This is [OSM's](https://osm.etsi.org/) emulation platform.
 
 This emulation platform was created to support network  service developers to locally prototype and test complete network service chains in realistic end-to-end multi-PoP scenarios. It allows the execution of real network functions, packaged as Docker containers, in emulated network topologies running locally on the network service developer's machine. The emulation platform is based on [Containernet](https://github.com/containernet/containernet).
 
