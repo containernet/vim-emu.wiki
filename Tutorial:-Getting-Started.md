@@ -134,7 +134,7 @@ net.stop()
 **Step 1: Start the emulator with two PoP topology**  
 ```bash
 # 1. (Terminal1) start the demo topology
-~/vim-emu$ sudo python examples/tango_default_cli_topology_2_pop.py
+~/vim-emu$ sudo python3 examples/tango_default_cli_topology_2_pop.py
 ```
 
 **Step 2: Check available (emulated) PoPs**  
@@ -330,7 +330,7 @@ Result:      Success.
 
 ```bash
 # 1. (Terminal1) start the demo topology with 5GTANGO LLCM
-~/vim-emu$ sudo python examples/tango_default_cli_topology_2_pop.py
+~/vim-emu$ sudo python3 examples/tango_default_cli_topology_2_pop.py
 
 # output (skipped)
 containernet>
@@ -554,7 +554,7 @@ The 5GTANGO service package and the 5GTANGO source project for snort is [here](h
 ### Workflow of the snort example - Step-by-step
 ```bash
 # 1. (Terminal1) start the demo topology
-sudo python tango_default_cli_topology_1_pop.py
+sudo python3 tango_default_cli_topology_1_pop.py
 
 # 2. (Terminal2) push snort service package to dummy gatekeeper
 curl -i -X POST -F package=@de.upb.ns-1vnf-ids-snort3.0.1.tgo http://127.0.0.1:5000/packages
